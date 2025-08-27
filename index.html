@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🙏 गणपति बप्पा मोरया 🙏</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+            background: linear-gradient(45deg, #8B4513, #CD853F, #DAA520, #FF8C00);
+            background-size: 400% 400%;
+            animation: divineGradient 8s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        @keyframes divineGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .divine-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 140, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(218, 165, 32, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+            backdrop-filter: blur(15px);
+            border: 3px solid rgba(218, 165, 32, 0.6);
+            position: relative;
+            z-index: 10;
+        }
+        
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #FFD700, #FF8C00, #CD853F, #DAA520);
+            border-radius: 25px;
+            z-index: -1;
+            animation: borderGlow 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes borderGlow {
+            0% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        h1 {
+            background: linear-gradient(45deg, #8B4513, #CD853F, #DAA520);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            animation: titlePulse 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes titlePulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.02); }
+        }
+        
+        .ganesh-container {
+            position: relative;
+            margin: 30px auto;
+            width: 250px;
+            height: 250px;
+        }
+        
+        .ganesh-image {
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, #FFD700, #FF8C00, #CD853F);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 100px;
+            color: #8B4513;
+            box-shadow: 
+                0 15px 30px rgba(0, 0, 0, 0.3),
+                inset 0 5px 10px rgba(255, 215, 0, 0.3);
+            animation: divineFloat 3s ease-in-out infinite;
+            border: 5px solid #8B4513;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .ganesh-image::before {
+            content: '🕉️';
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 30px;
+            color: #8B4513;
+            opacity: 0.7;
+            animation: omRotate 10s linear infinite;
+        }
+        
+        @keyframes omRotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        @keyframes divineFloat {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            }
+            33% {
+                transform: translateY(-10px) rotate(1deg);
+                box-shadow: 0 20px 35px rgba(0, 0, 0, 0.4);
+            }
+            66% {
+                transform: translateY(-5px) rotate(-1deg);
+                box-shadow: 0 18px 32px rgba(0, 0, 0, 0.35);
+            }
+        }
+        
+        .divine-aura {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border: 2px solid rgba(255, 215, 0, 0.5);
+            border-radius: 50%;
+            animation: auraExpand 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes auraExpand {
+            0% { 
+                transform: scale(1);
+                opacity: 0.8;
+            }
+            100% { 
+                transform: scale(1.1);
+                opacity: 0.4;
+            }
+        }
+        
+        .input-section {
+            margin: 30px 0;
+            position: relative;
+        }
+        
+        input[type="text"] {
+            width: 100%;
+            padding: 18px 20px;
+            border: 3px solid #CD853F;
+            border-radius: 15px;
+            font-size: 18px;
+            font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+            margin-bottom: 20px;
+            outline: none;
+            transition: all 0.3s ease;
+            background: rgba(255, 248, 220, 0.9);
+            text-align: center;
+        }
+        
+        input[type="text"]:focus {
+            border-color: #DAA520;
+            box-shadow: 0 0 15px rgba(218, 165, 32, 0.5);
+            background: rgba(255, 255, 255, 1);
+        }
+        
+        .button-container {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        button {
+            background: linear-gradient(45deg, #8B4513, #CD853F);
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        button:hover::before {
+            left: 100%;
+        }
+        
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(45deg, #A0522D, #DEB887);
+        }
+        
+        button:active {
+            transform: translateY(-1px);
+        }
+        
+        .greeting-message {
+            margin: 30px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            border-radius: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #8B4513;
+            box-shadow: 
+                0 8px 20px rgba(0, 0, 0, 0.2),
+                inset 0 2px 5px rgba(255, 255, 255, 0.3);
+            opacity: 0;
+            transform: translateY(-30px);
+            transition: all 0.6s ease;
+            border: 3px solid #8B4513;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+            position: relative;
+        }
+        
+        .greeting-message::before {
+            content: '🙏';
+            position: absolute;
+            top: -5px;
+            left: 20px;
+            font-size: 30px;
+            animation: prayerHands 2s ease-in-out infinite alternate;
+        }
+        
+        .greeting-message::after {
+            content: '🙏';
+            position: absolute;
+            top: -5px;
+            right: 20px;
+            font-size: 30px;
+            animation: prayerHands 2s ease-in-out infinite alternate-reverse;
+        }
+        
+        @keyframes prayerHands {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-5px); }
+        }
+        
+        .greeting-message.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .link-section {
+            margin-top: 25px;
+            padding: 20px;
+            background: rgba(139, 69, 19, 0.1);
+            border-radius: 15px;
+            border: 3px dashed #CD853F;
+            display: none;
+        }
+        
+        .link-section.show {
+            display: block;
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            0% { 
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .generated-link {
+            background: #2d3436;
+            color: #FFD700;
+            padding: 15px;
+            border-radius: 8px;
+            word-break: break-all;
+            margin: 15px 0;
+            font-family: monospace;
+            border: 2px solid #8B4513;
+        }
+        
+        /* Firecracker Effects */
+        .fireworks {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        
+        .firework {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            animation: fireworkExplosion 1.5s ease-out forwards;
+        }
+        
+        @keyframes fireworkExplosion {
+            0% {
+                transform: scale(0);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(2);
+                opacity: 0;
+            }
+        }
+        
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            animation: particleMove 2s ease-out forwards;
+        }
+        
+        @keyframes particleMove {
+            0% {
+                opacity: 1;
+                transform: translate(0, 0) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(var(--dx), var(--dy)) scale(0);
+            }
+        }
+        
+        .sparkles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 999;
+        }
+        
+        .sparkle {
+            position: absolute;
+            color: #FFD700;
+            font-size: 24px;
+            animation: sparkleFloat 4s linear infinite;
+        }
+        
+        @keyframes sparkleFloat {
+            0% {
+                opacity: 0;
+                transform: translateY(100vh) rotate(0deg) scale(0);
+            }
+            10% {
+                opacity: 1;
+                transform: translateY(90vh) rotate(36deg) scale(1);
+            }
+            90% {
+                opacity: 1;
+                transform: translateY(10vh) rotate(324deg) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-10vh) rotate(360deg) scale(0);
+            }
+        }
+        
+        .celebration-text {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 48px;
+            font-weight: bold;
+            color: #FFD700;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+            z-index: 1001;
+            opacity: 0;
+            animation: celebrationShow 3s ease-in-out;
+            pointer-events: none;
+        }
+        
+        @keyframes celebrationShow {
+            0% { 
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(0);
+            }
+            20% { 
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1.2);
+            }
+            80% { 
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
+            }
+            100% { 
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(0.8);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .ganesh-image {
+                width: 200px;
+                height: 200px;
+                font-size: 80px;
+            }
+            
+            .greeting-message {
+                font-size: 20px;
+            }
+            
+            .button-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            button {
+                width: 80%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="divine-pattern"></div>
+    <div class="sparkles" id="sparkles"></div>
+    <div class="fireworks" id="fireworks"></div>
+    
+    <div class="container">
+        <h1>🙏 श्री गणेशाय नमः 🙏</h1>
+        <p style="font-size: 18px; color: #8B4513; margin-bottom: 20px; font-weight: bold;">
+            गणपति बप्पा मोरया! मंगलमूर्ति मोरया!
+        </p>
+        
+        <div class="ganesh-container">
+            <div class="divine-aura"></div>
+            <div class="ganesh-image" id="ganeshImage">
+                🐘
+</div>
+        </div>
+        
+        <div class="input-section">
+            <input type="text" id="nameInput" placeholder="🙏 अपना पूजनीय नाम यहाँ लिखें... 🙏" maxlength="50">
+            <div class="button-container">
+                <button onclick="generateGreeting()">🌟 दिव्य शुभकामना बनाएं 🌟</button>
+                <button onclick="generateLink()">🔗 पवित्र लिंक बनाएं 🔗</button>
+                <button onclick="shareDirectly()" id="shareButton" style="display: none;">📱 तुरंत शेयर करें 📱</button>
+            </div>
+        </div>
+        
+        <div class="greeting-message" id="greetingMessage"></div>
+        
+        <div class="link-section" id="linkSection">
+            <h3 style="color: #8B4513; margin-bottom: 15px;">🎊 आपका दिव्य लिंक तैयार है 🎊</h3>
+            <div class="generated-link" id="generatedLink"></div>
+            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 15px;">
+                <button onclick="copyLink()">📋 लिंक कॉपी करें</button>
+                <button onclick="shareDirectly()">📱 तुरंत शेयर करें</button>
+            </div>
+            
+            <!-- Quick Share Options -->
+            <div style="margin-top: 20px; padding-top: 15px; border-top: 2px dashed #CD853F;">
+                <h4 style="color: #8B4513; margin-bottom: 10px;">🔗 Quick Share Options:</h4>
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                    <button onclick="shareToWhatsApp()" style="background: linear-gradient(45deg, #25D366, #128C7E); font-size: 14px; padding: 8px 12px;">
+                        📱 WhatsApp
+                    </button>
+                    <button onclick="shareToTelegram()" style="background: linear-gradient(45deg, #0088cc, #006699); font-size: 14px; padding: 8px 12px;">
+                        ✈️ Telegram
+                    </button>
+                    <button onclick="shareToFacebook()" style="background: linear-gradient(45deg, #4267B2, #365899); font-size: 14px; padding: 8px 12px;">
+                        📘 Facebook
+                    </button>
+                    <button onclick="shareToTwitter()" style="background: linear-gradient(45deg, #1DA1F2, #0d8bd9); font-size: 14px; padding: 8px 12px;">
+                        🐦 Twitter
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // URL से नाम पढ़ना
+        function getNameFromURL() {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get('name');
+        }
+        
+        // पेज लोड पर चेक करना
+        window.onload = function() {
+            const nameFromURL = getNameFromURL();
+            if (nameFromURL) {
+                document.getElementById('nameInput').value = nameFromURL;
+                setTimeout(() => {
+                    generateGreeting();
+                    showCelebration();
+                    createFireworks();
+                    playDivineAnimation();
+                }, 500);
+            }
+            createContinuousSparkles();
+        }
+        
+        function generateGreeting() {
+            const name = document.getElementById('nameInput').value.trim();
+            const greetingElement = document.getElementById('greetingMessage');
+            const ganeshImage = document.getElementById('ganeshImage');
+            
+            if (name === '') {
+                alert('🙏 कृपया अपना पूजनीय नाम लिखें! 🙏');
+                return;
+            }
+            
+            const greetings = [
+                `🙏 ${name} जी, गणपति बप्पा मोरया! विघ्न विनाशक गणेश आपका कल्याण करे! 🙏`,
+                `✨ ${name}, श्री गणेश चतुर्थी की अनंत शुभकामनाएं! मंगलमूर्ति सदा आपके साथ रहे! ✨`,
+                `🌟 ${name} जी, लम्बोदर गणपति आपको सुख-समृद्धि और आनंद दे! गणपति बप्पा मोरया! 🌟`,
+                `🎊 ${name}, एकदन्त गणेश आपके सभी मनोरथ पूर्ण करे! जय गणेश देवा! 🎊`,
+                `💫 ${name} जी, वक्रतुण्ड महाकाय आपका सदा भला करे! गणपति बप्पा मोरया! 💫`,
+                `🕉️ ${name}, गजानन गणपति आपके जीवन में खुशियों की बारिश करे! हर हर महादेव! 🕉️`
+            ];
+            
+            const randomGreeting = greetings[Math.floor(Math.random() * greetings.length)];
+            greetingElement.innerHTML = randomGreeting;
+            greetingElement.classList.add('show');
+            
+            // गणेश इमेज को divine animate करना
+            ganeshImage.style.animation = 'none';
+            setTimeout(() => {
+                ganeshImage.style.animation = 'divineFloat 3s ease-in-out infinite';
+            }, 100);
+            
+            createFireworks();
+            createDivineSparkles();
+        }
+        
+        function generateLink() {
+            const name = document.getElementById('nameInput').value.trim();
+            
+            if (name === '') {
+                alert('🙏 कृपया पहले अपना नाम लिखें! 🙏');
+                return;
+            }
+            
+            const baseURL = window.location.origin + window.location.pathname;
+            const generatedURL = `${baseURL}?name=${encodeURIComponent(name)}`;
+            
+            document.getElementById('generatedLink').textContent = generatedURL;
+            document.getElementById('linkSection').classList.add('show');
+            
+            createFireworks();
+        }
+        
+        function copyLink() {
+            const linkText = document.getElementById('generatedLink').textContent;
+            
+            navigator.clipboard.writeText(linkText).then(() => {
+                alert('🎉 लिंक कॉपी हो गया! अब आप इसे शेयर करके गणेश जी का आशीर्वाद बांटें! 🎉');
+                createFireworks();
+            }).catch(() => {
+                const textArea = document.createElement('textarea');
+                textArea.value = linkText;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                alert('🎉 लिंक कॉपी हो गया! गणपति बप्पा मोरया! 🎉');
+            });
+        }
+        
+        // Firecracker Effects
+        function createFireworks() {
+            const fireworksContainer = document.getElementById('fireworks');
+            const colors = ['#FFD700', '#FF8C00', '#CD853F', '#DAA520', '#FFA500', '#FF6347'];
+            
+            for (let i = 0; i < 8; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight * 0.6;
+                    createFireworkExplosion(x, y, colors[Math.floor(Math.random() * colors.length)]);
+                }, i * 200);
+            }
+        }
+        
+        function createFireworkExplosion(x, y, color) {
+            const particleCount = 20;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+                particle.style.backgroundColor = color;
+                particle.style.boxShadow = `0 0 6px ${color}`;
+                
+                const angle = (i / particleCount) * Math.PI * 2;
+                const velocity = 50 + Math.random() * 100;
+                const dx = Math.cos(angle) * velocity;
+                const dy = Math.sin(angle) * velocity;
+                
+                particle.style.setProperty('--dx', dx + 'px');
+                particle.style.setProperty('--dy', dy + 'px');
+                
+                document.getElementById('fireworks').appendChild(particle);
+                
+                setTimeout(() => {
+                    if (particle.parentNode) {
+                        particle.parentNode.removeChild(particle);
+                    }
+                }, 2000);
+            }
+        }
+        
+        function createDivineSparkles() {
+            const sparklesContainer = document.getElementById('sparkles');
+            const sparkleSymbols = ['✨', '🌟', '⭐', '💫', '🎊', '🎉', '🙏', '🕉️', '🔥', '💎'];
+            
+            for (let i = 0; i < 25; i++) {
+                setTimeout(() => {
+                    const sparkle = document.createElement('div');
+                    sparkle.className = 'sparkle';
+                    sparkle.textContent = sparkleSymbols[Math.floor(Math.random() * sparkleSymbols.length)];
+                    sparkle.style.left = Math.random() * 100 + '%';
+                    sparkle.style.animationDelay = Math.random() * 3 + 's';
+                    sparkle.style.fontSize = (16 + Math.random() * 16) + 'px';
+                    sparklesContainer.appendChild(sparkle);
+                    
+                    setTimeout(() => {
+                        if (sparkle.parentNode) {
+                            sparkle.parentNode.removeChild(sparkle);
+                        }
+                    }, 4000);
+                }, i * 150);
+            }
+        }
+        
+        function createContinuousSparkles() {
+            setInterval(() => {
+                if (Math.random() > 0.7) {
+                    const sparkle = document.createElement('div');
+                    sparkle.className = 'sparkle';
+                    sparkle.textContent = ['✨', '🌟', '🙏'][Math.floor(Math.random() * 3)];
+                    sparkle.style.left = Math.random() * 100 + '%';
+                    sparkle.style.fontSize = (12 + Math.random() * 8) + 'px';
+                    document.getElementById('sparkles').appendChild(sparkle);
+                    
+                    setTimeout(() => {
+                        if (sparkle.parentNode) {
+                            sparkle.parentNode.removeChild(sparkle);
+                        }
+                    }, 4000);
+                }
+            }, 1000);
+        }
+        
+        function showCelebration() {
+            const celebrationTexts = [
+                'गणपति बप्पा मोरया!',
+                'मंगलमूर्ति मोरया!',
+                'जय गणेश देवा!',
+                'विघ्न हर्ता गणेश!'
+            ];
+            
+            const celebrationDiv = document.createElement('div');
+            celebrationDiv.className = 'celebration-text';
+            celebrationDiv.textContent = celebrationTexts[Math.floor(Math.random() * celebrationTexts.length)];
+            document.body.appendChild(celebrationDiv);
+            
+            setTimeout(() => {
+                if (celebrationDiv.parentNode) {
+                    celebrationDiv.parentNode.removeChild(celebrationDiv);
+                }
+            }, 3000);
+        }
+        
+        function playDivineAnimation() {
+            const ganeshImage = document.getElementById('ganeshImage');
+            ganeshImage.style.animation = 'none';
+            setTimeout(() => {
+                ganeshImage.style.animation = 'divineFloat 2s ease-in-out infinite';
+            }, 100);
+        }
+        
+        // Enter key support
+        document.getElementById('nameInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                generateGreeting();
+            }
+        });
+        
+        // Auto-generate divine sparkles
+        setInterval(createDivineSparkles, 10000);
+    </script>
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : '6d263e8ebd3a06fb1c3839bb59f6a01f',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/6d263e8ebd3a06fb1c3839bb59f6a01f/invoke.js"></script>
